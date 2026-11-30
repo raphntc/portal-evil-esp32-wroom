@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📡 evil-portal-esp32-wroom
+# 📡 portal-evil-esp32-wroom
 
 ### Laboratório educacional de segurança Wi-Fi para ESP32-WROOM
 
@@ -98,7 +98,7 @@ com autorização e — principalmente — **defender** redes contra ele.
 ## 🗂️ Estrutura do repositório
 
 ```
-evil-portal-esp32-wroom/
+portal-evil-esp32-wroom/
 ├── 📶 captive-portal/
 │   └── captive-portal.ino      # Demonstração de portal cativo
 ├── ⚡ NetworkDeAuth/
