@@ -4,7 +4,7 @@
 
 ### Firmware unificado de seguranca Wi-Fi para ESP32-WROOM
 
-*Adaptado do [VEXZORD-M5STICK-S3](https://github.com/raphntc/VEXZORD-M5STICK-S3) para a placa ESP32-WROOM.*
+*Adaptado do [VEXZORD-M5STICK-S3](https://github.com/z3r4kdev/VEXZORD-M5STICK-S3) para a placa ESP32-WROOM.*
 
 <br>
 
@@ -297,13 +297,13 @@ sobre qualquer permissao de uso do software.
 
 **Raphael Marques**
 
-[![GitHub](https://img.shields.io/badge/GitHub-raphntc-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/raphntc)
+[![GitHub](https://img.shields.io/badge/GitHub-z3r4kdev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/z3r4kdev)
 
 *Profissional de TI com foco em seguranca da informacao e red teaming.*
 
 <br>
 
-Baseado no [VEXZORD-M5STICK-S3](https://github.com/raphntc/VEXZORD-M5STICK-S3).
+Baseado no [VEXZORD-M5STICK-S3](https://github.com/z3r4kdev/VEXZORD-M5STICK-S3).
 
 Contribuicoes que melhorem o valor **educacional e defensivo** do projeto sao bem-vindas.
 
